@@ -1,0 +1,17 @@
+[package]
+name = "encrypted_system"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "lock"
+path = "src/main.rs"
+
+[dependencies]
+aes-gcm = "0.10"
+argon2 = "0.5"
+rand = "0.8"
+clap = { version = "4", features = ["derive"] }
+walkdir = "2"
+anyhow = "1"
+rpassword = "7"
